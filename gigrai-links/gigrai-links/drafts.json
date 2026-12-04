@@ -2,26 +2,6 @@
   "_help": "Suggested posts written by the weekly Claude scheduled task. They appear in the private editor (/admin) under 'Suggested drafts'. Nothing here is published until you open it in the editor and press Publish.",
   "drafts": [
     {
-      "id": "2026-10-28-holiday-job-scams-mystery-shopper",
-      "created": "2026-10-28T11:44:24.000Z",
-      "title": "Holiday job scams are back: fake mystery shopper offers and recruiters you never contacted",
-      "slug": "holiday-job-scams-mystery-shopper",
-      "cat": "scams",
-      "summary": "The BBB warns fake mystery shopper offers are spreading ahead of the holidays, and mass job applications make fake recruiters harder to spot. Here is how to protect yourself.",
-      "body": "It's that time of year again. As people look for extra income before the holidays, fake job offers come back with them. This week the Better Business Bureau (BBB) in the US warned that fake mystery shopper offers are spreading, and a recent Malwarebytes article explains why it's getting harder to tell a real recruiter from a scammer when you've applied to dozens of roles.\n\nIf you look for remote or flexible work online, including AI training work, both stories are worth a few minutes of your time.\n\n## The mystery shopper trick\n\nAccording to the BBB, fake mystery shopper offers turn up every autumn, and the seasonal rise seems to start a little earlier each year. Daniel Irwin of BBB Mid-South told local broadcaster WBBJ that people are being \"inundated with these fake offers\".\n\nThe scam usually works like this:\n\n1. You're offered a mystery shopping \"assignment\" and sent a cheque, sometimes worth several thousand dollars.\n2. You're told to pay it in, keep a slice as your wages, and spend the rest on gift cards for the \"employer\".\n3. Days later the bank finds the cheque is fake. By then the gift card codes have gone to the scammers, and you owe the bank the full amount.\n\nThe BBB's advice is simple: never pay in a cheque from a stranger and then send part of the money on, never pay an employer with gift cards, and be very wary of unsolicited offers promising easy money for flexible hours.\n\n## Why mass applying makes scams harder to spot\n\nMalwarebytes raises a less obvious problem. Many job seekers now send out large numbers of applications, often with AI tools, and don't keep track of them. When you're expecting replies from all over the place, a message from a \"recruiter\" you've never contacted can easily look like a normal reply.\n\nThe article points out that this doesn't prove mass applying causes people to fall for scams, but it does make the fakes harder to notice. It cites research commissioned by Virgin Media O2 in which almost half of UK 18 to 24-year-olds surveyed said they'd been offered jobs they never applied for.\n\nAmong the tricks it lists:\n\n- **Task scams** that promise big daily earnings for an hour or so of \"work\", then ask you to deposit money to unlock your pay\n- **Fake interview apps** that are really spyware\n- **Booking links and sign-in pages** built to steal your social media or Google logins\n- **Parcel jobs** that turn you into a money or goods mule\n\n## What it means for you\n\nReal AI training platforms do contact people and do pay for flexible remote work, which is exactly why scammers copy them. A few habits will protect you:\n\n- **Keep a simple log** of every role you apply for: platform, role, date and the original listing. If a message doesn't match anything in it, treat it with suspicion.\n- **Check independently.** Go to the company's own website rather than clicking a link in a text, WhatsApp or email. Seeing a logo you recognise is no guarantee.\n- **Never pay to get paid.** No genuine platform asks you to deposit money, buy gift cards or pay a \"fee\" before you can withdraw earnings.\n- **Be careful with software and logins.** Don't install apps or sign in through a link a recruiter sends you until you've confirmed they're real.\n- **Turn on two-factor authentication** for your email and payment accounts.\n- **Report it.** In the US, the BBB Scam Tracker collects reports. Elsewhere, use your national fraud reporting service.\n\nIf an offer comes to you out of the blue and the pay sounds too good for the effort, slow down. A real opportunity will still be there after you've checked.",
-      "sources": [
-        {
-          "title": "WBBJ: BBB warns of mystery shopper scam targeting holiday job seekers",
-          "url": "https://www.wbbjtv.com/2026/10/27/bbb-warns-mystery-shopper-scam-targeting-holiday-job-seekers/"
-        },
-        {
-          "title": "Malwarebytes: \"Spray and pray\" job applications could make it harder for you to spot a scam",
-          "url": "https://www.malwarebytes.com/blog/news/2026/10/spray-and-pray-job-applications-could-make-it-harder-for-you-to-spot-a-scam"
-        }
-      ],
-      "affiliate": ""
-    },
-    {
       "id": "2026-10-30-remote-work-from-the-office",
       "created": "2026-10-30T06:43:21.212Z",
       "title": "Back in the office, still on Zoom: New York Fed finds many office days are remote in all but name",
@@ -280,6 +260,30 @@
         }
       ],
       "affiliate": "mercor"
+    },
+    {
+      "id": "2026-12-04-tiktok-telegram-task-scam",
+      "created": "2026-12-04T06:46:46.508Z",
+      "title": "A TikTok 'work from home' advert cost one woman over $5,000: how task scams hook you",
+      "slug": "tiktok-telegram-task-scam",
+      "cat": "scams",
+      "summary": "A fake work-from-home job found on TikTok moved to Telegram and reportedly cost one woman more than $5,000. Here's how task scams work and how to protect yourself.",
+      "body": "A woman in Orlando, Florida, says she lost more than $5,000 after answering a TikTok advert for a work-from-home job, according to a report this week from local news site ClickOrlando. Her story follows a pattern the US Federal Trade Commission (FTC) has been warning about for some time: the \"task scam\", where you are paid a little at first and then asked to pay a lot more.\n\nIf you look for remote work online, including AI training gigs, it is worth knowing exactly how this one plays out, because the early steps can look very convincing.\n\n## How the scam unfolded\n\nAccording to the report, the advert promised products to assemble at home and send back. No products ever arrived. Instead, things moved quickly:\n\n- The conversation shifted from TikTok to **Telegram**, where people using first names only handled the \"job\". They refused to speak on the phone.\n- She was told to buy products through \"merchant accounts\" and complete tasks, paying through **Cash App**, with different account names for different payments.\n- She sent $98 and got $117 back. That small profit made the job feel real.\n- Next came a request for $980, then more money to \"unfreeze\" her account after the recruiters blamed her for mistakes.\n\nIn total she reportedly sent more than $5,000. When they asked for another $4,074, she refused. She believed the job was linked to Handmade.com, but the company says it does not offer product-assembly or paid-task jobs.\n\n## Why task scams work\n\nThe FTC describes task scams as fake jobs where you do simple, repetitive online tasks, such as rating products or \"boosting\" items, and watch a commission balance grow in an app. The balance is not real. Sooner or later you are told to deposit your own money, often in cryptocurrency, to unlock more tasks or withdraw your earnings. Anyone who pays loses that money.\n\nThe small first payout is the hook. It is designed to build trust before the bigger requests begin.\n\n## Social media is where many of these start\n\nThe FTC's own figures show how often social media is the starting point. In its April 2026 data spotlight, it said:\n\n- People reported losing **$2.1 billion** to scams that started on social media in 2025, about eight times the 2020 figure.\n- Around **one in three** people who lost money to job or business-opportunity scams in 2025 said it began on social media.\n- Facebook had the highest reported losses, followed by WhatsApp and Instagram.\n\nThese are US figures, and the FTC notes that many scams are never reported, but the same tactics turn up worldwide.\n\n## What it means for you\n\nGenuine AI training and remote work platforms do not work like this. Keep these rules in mind:\n\n1. **Never pay to get paid.** No real employer asks you to deposit money, buy products or \"unlock\" your earnings. As the FTC puts it, *never pay anyone to get a job or to get paid*.\n2. **Be wary when a job moves to Telegram or WhatsApp** and the \"recruiter\" will not take a call or do a proper interview.\n3. **Do not trust an in-app balance.** A number on a screen is not money in your account.\n4. **Check the company yourself.** Go to its official website rather than using links or contacts the recruiter sends you.\n5. **Hold back personal and bank details** until you have confirmed the job is real.\n6. **If you have already paid,** contact your bank, card issuer or payment app straight away, and report it (in the US, at ReportFraud.ftc.gov; elsewhere, to your national fraud reporting service).\n\nIf you want to find legitimate remote AI training work, search for roles on platforms with a public website, clear pay terms and a proper application process, and treat any offer that arrives out of the blue with suspicion.",
+      "sources": [
+        {
+          "title": "ClickOrlando: Orlando woman says TikTok work-from-home job scam cost her more than $5,000",
+          "url": "https://www.clickorlando.com/news/investigators/2026/12/03/orlando-woman-says-tiktok-work-from-home-job-scam-cost-her-more-than-5000/"
+        },
+        {
+          "title": "FTC: Reported losses to scams on social media eight times higher than in 2020",
+          "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2026/04/reported-losses-scams-social-media-eight-times-higher-2020"
+        },
+        {
+          "title": "FTC Consumer Alerts: Task scams create the illusion of making money",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2024/11/task-scams-create-illusion-making-money"
+        }
+      ],
+      "affiliate": ""
     }
   ]
 }
