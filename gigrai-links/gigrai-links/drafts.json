@@ -2,30 +2,6 @@
   "_help": "Suggested posts written by the weekly Claude scheduled task. They appear in the private editor (/admin) under 'Suggested drafts'. Nothing here is published until you open it in the editor and press Publish.",
   "drafts": [
     {
-      "id": "2026-10-30-remote-work-from-the-office",
-      "created": "2026-10-30T06:43:21.212Z",
-      "title": "Back in the office, still on Zoom: New York Fed finds many office days are remote in all but name",
-      "slug": "remote-work-from-the-office-new-york-fed",
-      "cat": "remote",
-      "summary": "A New York Fed study finds roughly half of in-office days are spent entirely on video calls or solo work, and official figures may miss most remote work.",
-      "body": "Plenty of employers have spent the last few years calling staff back to their desks. A new paper from the Federal Reserve Bank of New York suggests that, for many of those workers, the office day looks a lot like a day at home, just with a commute bolted on.\n\nThe study, titled *Remote Work from the Office* and written by economists Natalia Emanuel and Emma Harrington, was published as a New York Fed staff report this month. It is based on a survey of college-educated Americans, plus other data on how teams are spread out.\n\n## What the research found\n\nThe headline finding is striking: roughly half of in-office days are spent entirely on video calls or doing solo work. In the authors' words, these workers \"commute in just to work remotely from the office\".\n\nA few other points stand out:\n\n- **Official figures undercount remote work.** The authors argue that measures which only count working from home miss up to three quarters of how much remote work really happens.\n- **Distance is the biggest driver.** Teammates are often based in different offices or work fully remotely, so even people who go in end up on calls.\n- **Coordination is patchy.** People don't always follow in-office rules, and teams often fail to line up the same days.\n- **Habits stick.** Many people take calls from their desks rather than booking a meeting room, even when everyone is in the same building.\n\n## Why it matters for the return-to-office debate\n\nReturn-to-office mandates are usually justified by collaboration: the idea that being together sparks better teamwork. This research doesn't say offices are pointless, but it does suggest that simply requiring attendance doesn't guarantee much face-to-face work.\n\nForbes, covering the paper, framed it as evidence that office mandates often fall short of their goals, and that how in-office days are planned may matter more than how many there are.\n\nFor remote workers, it is also a useful reminder of something many already know: modern work is distributed by default. A team spread across cities, countries and time zones runs on video calls, chat and shared documents, wherever its members happen to be sitting.\n\n## What it means for you\n\nIf you work remotely, or want to, including in AI training and other online contract work, here is how to use this:\n\n1. **Treat remote skills as core skills.** Clear written updates, good video-call habits and working across time zones are what distributed teams rely on. Mention them on your profile and in applications.\n2. **Don't assume a hybrid job means real teamwork.** If you are weighing an office-based role against remote contract work, ask who your teammates are and where they sit. You may be on calls all day anyway.\n3. **Use the research when negotiating.** If an employer is pushing you back in, it is fair to ask what the office days are actually for and how they will be coordinated.\n4. **Keep your setup professional.** Since so much work happens over video either way, a reliable connection, a decent headset and a quiet space matter wherever you work.\n5. **Stay flexible.** Remote and contract work, including AI training projects, can be stop-start. Building skills that transfer across platforms and teams keeps your options open.\n\nThe office isn't going away, but this study is a good sign that the line between \"remote\" and \"in-office\" work is much blurrier than the debate suggests.",
-      "sources": [
-        {
-          "title": "Federal Reserve Bank of New York (Fed in Print): Remote Work from the Office",
-          "url": "https://fedinprint.org/item/fednsr/103946"
-        },
-        {
-          "title": "Federal Reserve Bank of New York: Staff Report 1211, Remote Work from the Office",
-          "url": "https://www.newyorkfed.org/research/staff_reports/sr1211"
-        },
-        {
-          "title": "Forbes: Why Return-To-Office Mandates Fall Short, According To New Research",
-          "url": "https://www.forbes.com/sites/carolinecastrillon/2026/10/27/why-return-to-office-mandates-fall-short-according-to-new-research/"
-        }
-      ],
-      "affiliate": ""
-    },
-    {
       "id": "2026-11-02-outlier-scale-ai-gdpr-surveillance-complaints",
       "created": "2026-11-02T06:41:41.312Z",
       "title": "Privacy group accuses Outlier owner Scale AI of tracking AI trainers too closely",
@@ -281,6 +257,30 @@
         {
           "title": "FTC Consumer Alerts: Task scams create the illusion of making money",
           "url": "https://consumer.ftc.gov/consumer-alerts/2024/11/task-scams-create-illusion-making-money"
+        }
+      ],
+      "affiliate": ""
+    },
+    {
+      "id": "2026-12-07-scale-ai-frontier-data-layoffs",
+      "created": "2026-12-07T06:40:57.167Z",
+      "title": "Scale AI cuts jobs on its frontier data team: what Outlier workers should know",
+      "slug": "scale-ai-frontier-data-layoffs",
+      "cat": "ai-work",
+      "summary": "Scale AI, owner of Outlier, has confirmed layoffs on the team that trains data for big AI labs. Here's what happened and how AI trainers can protect their income.",
+      "body": "Scale AI, the company behind the Outlier gig platform, has cut jobs again. This time the cuts hit its frontier data team, the group that works on training data for the biggest AI labs. The news was first reported by Business Insider late last week, and Scale has since confirmed it.\n\nIf you do tasks on Outlier, or you're weighing up which AI training platforms to join, here's what happened and why it matters.\n\n## What Scale AI has confirmed\n\n- Scale has laid off what's been described as **\"dozens\"** of staff on its frontier data team. It hasn't said exactly how many.\n- The company calls it a restructuring, aimed at lining the team up with what its AI lab and business clients now want.\n- Spokesperson Joe Osborne said Scale had made \"the difficult decision to eliminate certain positions\", while stressing that it is still investing in its frontier data business.\n- According to reports, some of those affected shared the news on LinkedIn.\n\nThe reports talk about employees. Nothing so far says Outlier contributors or other contractors have been dropped in this round.\n\n## A difficult 18 months for Scale\n\nThis isn't the first shake-up. Since Meta bought a large stake in mid-2025 (reportedly around $14.3 billion), things have changed a lot at Scale:\n\n- Co-founder Alexandr Wang moved to Meta to lead its AI work.\n- Some long-standing customers, including Meta's rivals, reportedly paused or scaled back their work with Scale. OpenAI said it had already been winding down its work there.\n- In July 2025 Scale cut about 14% of its full-time staff, roughly 200 people, and ended work with around 500 contractors.\n- In October 2025 it closed a small team of on-site contractors in Dallas who did general chatbot work, saying the industry was moving towards **higher-skill, expert data work**.\n\nSince then, Scale has leaned into custom AI projects for large firms and government bodies. Forbes has projected that its revenue will top $1 billion this year, so the company isn't shrinking overall. It's changing what it sells.\n\n## Why the frontier data team matters\n\nThe frontier data team works on improving models for the big AI labs. That's the kind of work that flows down to people on platforms like Outlier: writing prompts, ranking answers and checking reasoning. When a company restructures the team that manages that work, the projects on offer can change too, whether that's the subjects, the pay rates or how much work there is.\n\nWe don't know yet whether that will happen here. But the pattern across the industry this year has been clear: less general writing and rating work, and more demand for people with real expertise in areas like medicine, law, finance, coding and science.\n\n## What it means for you\n\n- **Don't rely on one platform.** If most of your income comes from Outlier, consider signing up to one or two others so a quiet spell doesn't leave you with nothing. You can compare current openings on GigrAI.\n- **Lean into your expertise.** Put your degree, professional experience and specialist subjects at the front of your profiles. Expert projects are where the demand, and usually the better pay, is heading.\n- **Keep your own records.** Note your hours, tasks and payments. If projects get paused or changed, you'll have what you need to raise a pay query.\n- **Watch for scammers.** News of layoffs often brings fake \"recruiters\" offering replacement work. Real platforms never ask you to pay to join or to buy equipment.\n- **Treat it as a signal, not a panic.** One team restructuring doesn't mean Outlier is closing. But it's a good moment to check your options are spread out.\n\nWe'll keep an eye on any changes for Outlier contributors and update GigrAI's listings as things develop.",
+      "sources": [
+        {
+          "title": "NewsBytes: Meta-backed Scale AI lays off dozens of workers",
+          "url": "https://www.newsbytesapp.com/news/business/scale-ai-lays-off-dozens-of-employees-amid-restructuring/story"
+        },
+        {
+          "title": "Lapaas Voice: Meta-Backed Scale AI Restructures Frontier Data Team Amid Business Shift",
+          "url": "https://lapaasvoice.com/meta-backed-scale-ai-restructures-frontier-data-team-amid-business-shift"
+        },
+        {
+          "title": "Business Insider (via AOL): Scale AI cuts more contractors as it shifts toward more specialized AI training",
+          "url": "https://www.aol.com/articles/scale-ai-cuts-more-contractors-200944549.html"
         }
       ],
       "affiliate": ""
