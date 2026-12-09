@@ -2,34 +2,6 @@
   "_help": "Suggested posts written by the weekly Claude scheduled task. They appear in the private editor (/admin) under 'Suggested drafts'. Nothing here is published until you open it in the editor and press Publish.",
   "drafts": [
     {
-      "id": "2026-11-02-outlier-scale-ai-gdpr-surveillance-complaints",
-      "created": "2026-11-02T06:41:41.312Z",
-      "title": "Privacy group accuses Outlier owner Scale AI of tracking AI trainers too closely",
-      "slug": "outlier-scale-ai-gdpr-surveillance-complaints",
-      "cat": "ai-work",
-      "summary": "European privacy group noyb has filed five GDPR complaints alleging Scale AI's Outlier platform unlawfully monitors AI trainers. Scale AI rejects the claims. Here's what's alleged and how to protect yourself.",
-      "body": "If you've ever done tasks on Outlier, this one is worth a few minutes of your time. On 27 October, the European privacy group **noyb** filed five complaints under the EU's data protection law (GDPR) against Scale AI, the company behind Outlier. The group alleges that the platform monitors the people who train AI models far more closely than the law allows.\n\nScale AI has publicly rejected the claims. Nothing has been decided yet, but the case raises questions every AI trainer should be asking about the platforms they work on.\n\n## What noyb is alleging\n\nnoyb, the Vienna-based group founded by privacy campaigner Max Schrems, says Outlier illegally surveils European platform workers. Based on the coverage so far, the main points are:\n\n- **Heavy tracking while you work.** The complaints reportedly focus on extensive monitoring of trainers' activity, including third-party tracking tools running on the platform.\n- **Keystrokes and mouse movements.** Some reports say the tracking covers typing and mouse activity, not just which tasks you submit.\n- **Scale.** According to coverage of the complaints, noyb says around 900,000 trainers are tracked every few seconds.\n- **Biometric data.** Some outlets report that the complaints also raise concerns about how biometric data is handled.\n\nFive separate complaints were filed, which means several European data protection regulators may now look at the case.\n\n## What Scale AI says\n\nScale AI has rejected the accusation that it illegally surveils its AI-training workers. Regulators will now decide whether to investigate, and GDPR cases like this can take months or even years to resolve. For now, these are allegations, not findings.\n\n## Why this matters beyond Outlier\n\nMost AI training work is paid by the task or by the hour, so platforms have a strong reason to check that people are really working and not pasting in AI-generated answers. Activity monitoring is common across the industry. The question noyb is raising is where quality control ends and unlawful surveillance begins, especially for people who are classed as independent contractors rather than employees.\n\nWhatever the outcome, it's a reminder that when you sign up to a training platform, you're often agreeing to a lot more data collection than a typical job application.\n\n## What it means for you\n\n- **Read the privacy policy before you start.** Look for words like \"activity monitoring\", \"screen recording\", \"keystroke\" or \"third-party analytics\". If a platform won't say what it collects, treat that as a warning sign.\n- **Use a separate browser profile for task work.** Keep personal accounts, banking and messages out of the browser you use for training tasks. It limits what any tracker can see.\n- **Be careful with software installs.** If a project asks you to install a desktop app or extension, find out exactly what it records first.\n- **If you're in the UK or EU, you have rights.** Under GDPR you can ask a company for a copy of the personal data it holds on you (a \"subject access request\"). It's free and they generally have a month to reply.\n- **Keep your own records.** Save task IDs, hours and payment confirmations. If an account is suddenly flagged or closed, your own records are your best evidence.\n- **Don't panic-quit.** Outlier is still operating and paying people. Just go in with your eyes open, and spread your work across more than one platform so one decision can't wipe out your income.\n\nWe'll keep an eye on how the regulators respond.",
-      "sources": [
-        {
-          "title": "noyb: AI training platform Outlier illegally surveils European platform workers",
-          "url": "https://noyb.eu/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers"
-        },
-        {
-          "title": "The Register: EU privacy advocates accuse US data annotation firm of snooping on contractors",
-          "url": "https://www.theregister.com/legal/2026/10/27/eu-privacy-advocates-accuse-us-data-annotation-firm-of-snooping-on-contractors/5305757"
-        },
-        {
-          "title": "The Record: European digital rights nonprofit noyb sues Scale AI for 'invasive' worker surveillance",
-          "url": "https://therecord.media/noyb-sues-scale-ai-for-worker-surveillance"
-        },
-        {
-          "title": "Yahoo News: Scale AI rejects claims it illegally surveils AI-training workers",
-          "url": "https://www.yahoo.com/news/world/articles/scale-ai-rejects-claims-illegally-114758771.html"
-        }
-      ],
-      "affiliate": ""
-    },
-    {
       "id": "2026-11-04-ftc-imposter-ads-platforms",
       "created": "2026-11-04T06:41:25.009Z",
       "title": "Fake brand ads are costing billions, and the FTC wants platforms to do more",
@@ -281,6 +253,26 @@
         {
           "title": "Business Insider (via AOL): Scale AI cuts more contractors as it shifts toward more specialized AI training",
           "url": "https://www.aol.com/articles/scale-ai-cuts-more-contractors-200944549.html"
+        }
+      ],
+      "affiliate": ""
+    },
+    {
+      "id": "2026-12-09-eu-platform-work-rules-deadline",
+      "created": "2026-12-09T06:46:02.691Z",
+      "title": "Europe’s new platform work rules are here, but only four countries are ready",
+      "slug": "eu-platform-work-rules-deadline",
+      "cat": "remote",
+      "summary": "The EU deadline for platform work rules passed on 2 December, but only four countries fully adopted them. Here’s what they promise app-based and online workers.",
+      "body": "If you find work through an app or website, Europe's new platform work rules were meant to start protecting you this month. The deadline for EU countries to put the Platform Work Directive into national law passed on 2 December 2026, yet only four had fully done so: Estonia, Italy, Lithuania and Slovakia.\n\nHere's what the rules promise, why the delay matters and what you can do now.\n\n## What the new rules cover\n\nThe European Commission describes platform work as work organised through a website or an app. Its examples include delivery riders and taxi drivers, but also online tasks such as translation and data input, so people doing task-based work from home are part of the picture too.\n\nThe main protections are:\n\n- **A presumption of employment.** Where a platform controls and directs how you work, you're presumed to be an employee. It's then up to the platform to prove you're genuinely self-employed.\n- **Openness about algorithms.** Workers must be told about automated systems that monitor them or make decisions about them.\n- **A human in the loop.** Decisions to restrict, suspend or close your account must be taken by \"a human being\", according to the Commission. You can ask for an explanation and request a human review.\n- **Limits on data.** Platforms can't process certain personal data, such as your emotional or psychological state or your private conversations.\n- **Ways to complain.** Countries must give workers access to fair dispute resolution and protect them from retaliation.\n\n## Why most countries are late\n\nA directive only bites once each country writes it into its own law. According to figures from the Digital Platform Observatory and the European Trade Union Confederation, reported by EUobserver and summarised by Remote Work Europe, just four of the 27 member states had fully done this by the deadline.\n\nThat means the rights now exist at EU level but, in most countries, there is no national law yet that spells out how to claim them. The Commission has urged member states to make the rules \"a reality\", and says its upcoming Quality Jobs Act will look at algorithmic management beyond the platform economy.\n\n## Does it apply to AI training work?\n\nThat depends on details that are still being settled. Whether a particular AI training platform counts as a \"digital labour platform\" under national law, and whether it controls your work closely enough to trigger the employment presumption, will come down to each country's rules and, eventually, to the courts. Nothing here means your current contract changes overnight.\n\nWhat is clear is that the direction of travel favours more transparency. Things like sudden account deactivations or being dropped from a project by an automated system are exactly the kinds of decisions the directive wants a human to check and explain.\n\n## What it means for you\n\n- **Check where you stand.** If you live in Estonia, Italy, Lithuania or Slovakia, look up your national rules now. Elsewhere in the EU, keep an eye on your government's progress.\n- **Keep records.** Save task instructions, pay statements, quality feedback and any messages about your account. If you ever need to challenge a decision, evidence helps.\n- **Ask for an explanation.** If your account is paused or removed, ask the platform in writing why, and whether a person reviewed it.\n- **Read the terms.** Note whether a platform sets your hours, rates or methods. That level of control is what the employment test looks at.\n- **Outside the EU?** These rules won't cover you directly, but large platforms often update their policies everywhere, so watch for changes to how account reviews and appeals work.\n- **Not legal advice.** If a dispute arises, talk to a local union, workers' advice service or employment lawyer.",
+      "sources": [
+        {
+          "title": "European Commission: Gig economy rights for platform workers reinforced",
+          "url": "https://commission.europa.eu/news-and-media/news/gig-economy-rights-platform-workers-reinforced-2026-12-02_en"
+        },
+        {
+          "title": "Remote Work Europe: Platform Work Directive deadline passes with four countries ready",
+          "url": "https://remoteworkeurope.eu/news/2026/platform-work-directive-deadline-four-countries/"
         }
       ],
       "affiliate": ""
