@@ -2,26 +2,6 @@
   "_help": "Suggested posts written by the weekly Claude scheduled task. They appear in the private editor (/admin) under 'Suggested drafts'. Nothing here is published until you open it in the editor and press Publish.",
   "drafts": [
     {
-      "id": "2026-11-04-ftc-imposter-ads-platforms",
-      "created": "2026-11-04T06:41:25.009Z",
-      "title": "Fake brand ads are costing billions, and the FTC wants platforms to do more",
-      "slug": "ftc-imposter-ads-platforms",
-      "cat": "scams",
-      "summary": "The FTC is asking whether social media and search platforms should vet ads that impersonate real companies. Here is what it means if you look for AI training work online.",
-      "body": "Scam adverts that pose as a real company are now a big enough problem that the US Federal Trade Commission (FTC) is asking whether the platforms that run them should be held responsible. On 2 November it published a consumer alert inviting the public to have their say, and the comment window is open until **30 November 2026**.\n\nIt's an American rule-making process, but the ads it targets appear on the same social feeds, search engines and marketplaces used by remote workers everywhere, so it's worth knowing about.\n\n## What the FTC is looking at\n\nThe FTC already has a rule that bans impersonating government agencies and businesses. Now it's asking whether that rule should be updated, or a new one written, to cover the **advertising tools** that social media sites, search engines and online marketplaces sell.\n\nThe concern is that scammers buy ads, target them precisely and pose as well-known brands, much as legitimate advertisers do. Christopher Mufarrige, who heads the FTC's consumer protection bureau, put it this way: \"Today's impersonation scams are no longer the work of isolated con artists.\"\n\nIdeas the FTC has floated for platforms include:\n\n- checking advertisers and their ads before they go live\n- giving people an easy way to flag an ad that looks like an impersonation\n- investigating suspect ads and taking down the ones that turn out to be scams\n- taking action against the advertisers behind them\n\nThe formal notice was published in the Federal Register on 1 October, after a 2-0 vote by the Commission. It's an early-stage consultation, so no new rule exists yet.\n\n## The numbers behind it\n\nAccording to the FTC's own figures for 2025:\n\n- it received **more than 1 million reports** of imposter scams\n- people reported losing **nearly $3.5 billion** to them\n- almost 30% of people who lost money to scammers said the first contact came on social media, with reported losses of **$2.1 billion**\n\nThe FTC itself says the true cost is probably much higher, as many people never report.\n\n## Why this matters for AI training work\n\nThe FTC's alert doesn't single out job scams. But brand impersonation is a familiar tactic in our corner of the internet. Fake recruiters and look-alike pages borrow the names of well-known AI training platforms to collect personal details, ID documents or \"starter fees\" from people keen to get paid work. Paid ads are an easy way for these schemes to reach job seekers quickly, and they can look just as polished as the real thing.\n\n## What it means for you\n\n- **Don't apply through an ad.** If you see a sponsored post for AI training work, go to the platform's official website yourself (type the address or use a trusted directory like GigrAI) rather than clicking the link.\n- **Check the web address carefully.** Look-alike domains often add a word, swap a letter or use an unusual ending.\n- **Never pay to start.** Genuine AI training platforms don't charge sign-up, training or \"activation\" fees, and don't ask you to deposit money to unlock tasks.\n- **Be careful with ID.** Only upload identity documents inside the real platform's verified onboarding, never over chat apps or email.\n- **Report scam ads.** Use the platform's own \"report ad\" option. If you're in the US, you can also report fraud at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).\n- **Have your say.** Anyone can comment on the FTC's proposal until 30 November through the [Federal Register notice](https://www.federalregister.gov/documents/2026/10/01/2026-20143/rule-on-impersonation-of-government-and-businesses). If you've been targeted by a fake ad for AI work, your experience is exactly the kind of evidence regulators look for.",
-      "sources": [
-        {
-          "title": "FTC: Tell the FTC about imposter ads online",
-          "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/tell-ftc-about-imposter-ads-online"
-        },
-        {
-          "title": "FTC: FTC Seeks Public Comment on Whether to Update Rule on Impersonation of Government and Businesses to Address Platforms’ Role in Promoting Impersonation Scams",
-          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms"
-        }
-      ],
-      "affiliate": ""
-    },
-    {
       "id": "2026-11-06-canva-layoffs-hybrid-office",
       "created": "2026-11-06T06:41:04Z",
       "title": "Canva cuts around 1,270 roles and calls hybrid staff back to the office",
@@ -273,6 +253,30 @@
         {
           "title": "Remote Work Europe: Platform Work Directive deadline passes with four countries ready",
           "url": "https://remoteworkeurope.eu/news/2026/platform-work-directive-deadline-four-countries/"
+        }
+      ],
+      "affiliate": ""
+    },
+    {
+      "id": "2026-12-11-linkedin-india-job-scam-stigma",
+      "created": "2026-12-11T06:41:12.033Z",
+      "title": "One in three Indian professionals has fallen for a job scam, and most stay silent",
+      "slug": "linkedin-india-job-scam-stigma",
+      "cat": "scams",
+      "summary": "New LinkedIn research says 34% of Indian professionals have been caught by a job scam, but most never talk about it. Here's why that matters for AI trainers, and how to stay safe.",
+      "body": "A third of working professionals in India say they have been caught out by a job scam at some point, according to new LinkedIn research released this week. The more striking finding is what happens next: most people keep quiet about it, which leaves the scammers free to try the same trick on someone else.\n\nThat matters for anyone hunting for remote AI training work. Fake \"AI trainer\" and \"data annotation\" offers are an easy disguise for fraudsters, and they spread fastest where nobody is warning anyone.\n\n## What the research found\n\nThe survey was carried out by Censuswide for LinkedIn's Safe Job Search Guide. It asked 2,000 working professionals in India between late September and early October 2026. Key findings:\n\n- **34%** say they have fallen for a job scam on any platform or online service, not just LinkedIn.\n- **63%** have seen a job advert they suspected was fake.\n- **54%** agree that AI is making scams harder to spot.\n- **57%** worry that admitting they were scammed would make them look gullible or unprofessional to future employers, and **52%** say they have held back from sharing what happened.\n- **57%** have never seen anyone in their network post about being scammed.\n\nLinkedIn calls this the \"scam stigma gap\": people fear being judged, but the people around them don't actually see it that way.\n\n## Speaking up is seen as a good thing\n\nWhen asked how they view someone who posts a scam warning, **78%** described it as brave and helpful, and only **7%** said it made the person look less professional. Recruiters feel the same: **78%** said they think more highly of candidates who check that a role or recruiter is genuine before handing over sensitive details.\n\nRecruiters are being targeted too. **56%** of the recruiters surveyed said scammers had pretended to be them or their company, yet nearly half of those never put out a public warning.\n\nLinkedIn's India career expert, Nirajita Banerjee, summed up the advice simply: \"being deliberate is what keeps you protected.\"\n\n## How the scams tend to work\n\nLinkedIn's own data adds a useful pattern. More than one in four scam messages reported on the platform tried to move the conversation somewhere else, such as a personal messaging app, and most of those attempts came within about three days of first contact. Moving you off-platform takes you away from spam filters and safety warnings, which is exactly why scammers do it.\n\n## What it means for you\n\nWhether you're in India or anywhere else, the same habits will protect you when looking for AI training work:\n\n1. **Apply through the real site.** Go to the platform's own website yourself (for example micro1, Mercor, Outlier or DataAnnotation) rather than following a link in a message.\n2. **Be wary of quick moves to WhatsApp or Telegram.** Genuine AI training platforms run onboarding through their own systems.\n3. **Never pay to work.** No real platform asks for a fee, a \"deposit\", or for you to buy equipment or top up an account before you can earn.\n4. **Don't share bank or passport details early.** Identity checks happen inside the official platform, after you've signed up properly.\n5. **Slow down.** Pressure to act fast is a classic warning sign; a real employer won't withdraw an offer because you checked it.\n6. **Tell people if you're targeted.** Report the account, and warn others. As the research shows, most people will thank you for it, not judge you.\n\nIf you're unsure about an offer, check it against the verified platforms listed on GigrAI before you reply.",
+      "sources": [
+        {
+          "title": "IndianWeb2: The Scam Stigma Gap: Why Job Seekers Stay Silent and Recruiters Want Them to Speak Up",
+          "url": "https://www.indianweb2.com/2026/12/the-scam-stigma-gap-why-job-seekers.html"
+        },
+        {
+          "title": "SME Street: LinkedIn Research Finds 52% of Indian Professionals Hide Job Scam Experiences",
+          "url": "https://smestreet.in/infocus/linkedin-research-india-professionals-job-scam-experiences-12898024"
+        },
+        {
+          "title": "Wocult: One in three Indian professionals has fallen for a job scam, LinkedIn research finds",
+          "url": "https://www.wocult.com/news/linkedin-india-job-scam-survey-2026"
         }
       ],
       "affiliate": ""
