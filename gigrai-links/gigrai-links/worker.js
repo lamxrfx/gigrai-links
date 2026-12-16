@@ -264,6 +264,11 @@ const app = {
     // GigrAI assistant (see chat.js). POST { messages: [{role, content}], country }
     if (url.pathname === "/api/chat" && request.method === "POST") return handleChat(request, url, env, ctx);
 
+    // Feed check: which platforms loaded on the last refresh (no personal data)
+    if (url.pathname === "/api/feed-health") {
+      const c = typeof caches !== "undefined" ? await caches.default.match(new Request("https://cache.remotegigrai.internal/feed-health")) : null;
+      return new Response(c ? await c.text() : JSON.stringify({ note: "no refresh recorded yet on this server" }), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+    }
     // One role with its description: GET /api/job?id=mercor-list_xxx&country=GBR
     // Visitor's country from Cloudflare (no location prompt): GET /api/where
     if (url.pathname === "/api/where" && request.method === "GET") {
@@ -763,7 +768,7 @@ const ADAPTERS = {
   async mercor(p, env) {
     const base = env.MERCOR_API || "https://aws.api.mercor.com/work";
     const code = p.feed.referralCode;
-    const r = await fetch(`${base}/listings-explore-page`, { headers: { accept: "application/json" } });
+    const r = await fetch(`${base}/listings-explore-page`, { headers: { accept: "application/json", "accept-language": "en-GB,en;q=0.9", "user-agent": "Mozilla/5.0 (compatible; GigrAI-jobs/1.0; +https://remotegigrai.com)" } });
     if (!r.ok) throw new Error(`mercor feed ${r.status}`);
     const body = await r.json();
     const slug = t => String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 45).replace(/-+$/, "");
@@ -1790,11 +1795,25 @@ async function loadPlatformFeed(env, ctx) {
     const jobs = (await adapter(p, env)).filter(Boolean);
     return jobs.map(j => ({ ...j, via: p.name, platform: p.id }));
   }));
-  const jobs = [];
-  results.forEach((r, i) => {
-    if (r.status === "fulfilled") jobs.push(...r.value);
-    else console.error("feed failed", sources[i].id, String(r.reason)); // other platforms still load
-  });
+  const jobs = [], health = {};
+  await Promise.all(results.map(async (r, i) => {
+    const id = sources[i].id;
+    // Last good copy per platform (2 days), so one failed fetch doesn't make a platform vanish
+    const lastKey = new Request(`https://cache.remotegigrai.internal/feed-last/${id}`);
+    if (r.status === "fulfilled" && r.value.length) {
+      jobs.push(...r.value);
+      health[id] = { ok: true, roles: r.value.length };
+      if (cache) { const save = cache.put(lastKey, new Response(JSON.stringify(r.value), { headers: { "content-type": "application/json", "cache-control": "max-age=172800" } })); ctx?.waitUntil ? ctx.waitUntil(save) : await save; }
+      return;
+    }
+    const why = r.status === "fulfilled" ? "returned no roles" : String(r.reason).slice(0, 200);
+    console.error("feed failed", id, why); // other platforms still load
+    const old = cache ? await cache.match(lastKey) : null;
+    const kept = old ? await old.json().catch(() => []) : [];
+    jobs.push(...kept);
+    health[id] = { ok: false, error: why, keptFromLastGood: kept.length };
+  }));
+  if (cache) { const h = cache.put(new Request("https://cache.remotegigrai.internal/feed-health"), new Response(JSON.stringify({ at: new Date().toISOString(), platforms: health }), { headers: { "content-type": "application/json", "cache-control": "max-age=172800" } })); ctx?.waitUntil ? ctx.waitUntil(h) : await h; }
   if (!jobs.length && sources.length) throw new Error("all feeds failed");
   if (cache && jobs.length) {
     const res = new Response(JSON.stringify(jobs), { headers: { "content-type": "application/json", "cache-control": `max-age=${FEED_TTL}` } });
